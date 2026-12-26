@@ -25,6 +25,7 @@ growing focus on LLM agent security.
 | --- | --- |
 | [mcp-shield](https://github.com/guozhongk/mcp-shield) | Zero-dependency static & supply-chain security auditor for MCP configs, AI agent skills (`SKILL.md`), and server code with SARIF 2.1.0 output. |
 | [llm-promptwall](https://github.com/guozhongk/llm-promptwall) | OpenAI/Ollama-compatible LLM security firewall proxy with Base64/Hex evasion unpacking, DLP secret redaction, SQLite audit telemetry, and an OWASP LLM Top 10 benchmark UI. |
+| [agent-ctf-lab](https://github.com/guozhongk/agent-ctf-lab) | Interactive local-first CTF training arena for LLM agent security (direct override, Base64 WAF bypass, indirect RAG poisoning, MCP path traversal, Markdown OOB exfil) with live Blue-Team defense toggles. |
 | [secrule-forge](https://github.com/guozhongk/secrule-forge) | Local-first Web Studio & CLI for forging, linting, and AI-refining ProjectDiscovery Nuclei v3 templates and SigmaHQ rules with MITRE ATT&CK mapping. |
 
 ### Defensive Security Tools
