@@ -19,14 +19,24 @@ growing focus on LLM agent security.
 
 ## Selected projects
 
+### AI & LLM Agent Security
+
+| Project | What it does |
+| --- | --- |
+| [mcp-shield](https://github.com/guozhongk/mcp-shield) | Zero-dependency static & supply-chain security auditor for MCP configs, AI agent skills (`SKILL.md`), and server code with SARIF 2.1.0 output. |
+| [llm-promptwall](https://github.com/guozhongk/llm-promptwall) | OpenAI/Ollama-compatible LLM security firewall proxy with Base64/Hex evasion unpacking, DLP secret redaction, SQLite audit telemetry, and an OWASP LLM Top 10 benchmark UI. |
+| [secrule-forge](https://github.com/guozhongk/secrule-forge) | Local-first Web Studio & CLI for forging, linting, and AI-refining ProjectDiscovery Nuclei v3 templates and SigmaHQ rules with MITRE ATT&CK mapping. |
+
+### Defensive Security Tools
+
 | Project | What it does |
 | --- | --- |
 | [auth-log-guard](https://github.com/guozhongk/auth-log-guard) | Detects SSH brute-force patterns in OpenSSH auth logs with sliding-window analysis; text/JSON reports, allowlists, CI-friendly exit codes. |
 | [web-header-audit](https://github.com/guozhongk/web-header-audit) | Scores a site's security response headers and cookie flags (HSTS, CSP, frame protection, ...) with concrete fix suggestions. |
 | [sec-paper-radar](https://github.com/guozhongk/sec-paper-radar) | Builds a de-duplicated Markdown digest of recent cyber-security papers from the arXiv API. |
 
-All three are dependency-free Python with unit tests and CI — small,
-defensive, and meant to be read as much as run.
+Lightweight, test-covered Python tools and local-first web workbenches with
+CI — defensive by design, and meant to be read as much as run.
 
 ## Toolbox
 
@@ -34,6 +44,7 @@ Python · Java / Spring Boot · Vue 3 · Docker · Linux · Redis · Prometheus
 
 ## Currently
 
-- Iterating on the projects above and contributing small fixes, tests and
-  documentation to open-source security tools I use.
+- Iterating on the LLM agent security and defensive tooling above, and
+  contributing small fixes, tests, and detection rules to open-source
+  security projects.
 - Reading cyber-security papers weekly and writing up notes.
